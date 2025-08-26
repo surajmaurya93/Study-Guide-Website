@@ -1,3 +1,3 @@
 # Study-Guide Website
 
-![Study Guide](https://github.com/user-attachments/assets/3aef510a-0073-44fe-b5e4-9a008489828f)
+StudyGuide is an interactive online learning platform designed to support students and professionals with structured courses, personalized study plans, and practical resources. The platform focuses on effective study habits, engaging content, and skill-based learning.
